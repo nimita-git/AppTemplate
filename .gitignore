@@ -73,3 +73,11 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+package-lock.json
+/App.tsx
+/package-lock.json
+/yarn.lock
+/ios/Podfile.lock
+/build
+
